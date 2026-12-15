@@ -1,65 +1,60 @@
-<h1 align="center">Omid Zahedi</h1>
-<h3 align="center">Full-Stack Web Developer & Software Architect</h3>
-
-<p align="center">
-  <a href="https://omidzahedi.ir"><img src="https://img.shields.io/badge/Website-omidzahedi.ir-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: omidzahedi.ir" /></a>
-  <a href="mailto:omidz2069@gmail.com"><img src="https://img.shields.io/badge/Email-omidz2069@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: omidz2069@gmail.com" /></a>
-  <a href="https://t.me/Anony_muos"><img src="https://img.shields.io/badge/Telegram-@Anony__muos-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram: @Anony_muos" /></a>
-  <a href="https://t.me/Funny_learn"><img src="https://img.shields.io/badge/Channel-@Funny__learn-0ea5e9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram channel: @Funny_learn" /></a>
-  <a href="https://www.rtl-theme.com/author/omidw/products/"><img src="https://img.shields.io/badge/Rastchin-WordPress%20Products-f97316?style=for-the-badge&logo=wordpress&logoColor=white" alt="My WordPress themes and plugins on Rastchin (RTL-Theme)" /></a>
-</p>
-
----
-
-I'm **Omid Zahedi**, a senior full-stack web developer and software architect from Iran with more than ten years of experience building web-based projects. I have complete mastery of PHP and JavaScript and build anything that runs on the web, such as custom websites, WordPress themes and plugins, scripts and various tools.
-
-<div dir="rtl" align="right">
-
-من امید زاهدی هستم، یه برنامه نویس ارشد و معمار نرم افزار از ایران با بیش از ده سال تجربه و مهارت در ساخت پروژه های تحت وب. تسلط کامل به پی اچ پی و جاوا اسکریپت دارم و هر چیزی که تحت وب باشه میسازم، مثل سایت های اختصاصی، قالب و افزونه وردپرس، اسکریپت و ابزارهای مختلف.
-
-</div>
-
-## Skills
-
-- Complete mastery of PHP and JavaScript
-- Custom WordPress theme and plugin development
-- Professional user interface design
-- Custom website design and development
-- Scripts and various web tools
-- Database architecture with MySQL and REST API design
-
-<div dir="rtl" align="right">
-
-## مهارت ها
-
-- تسلط کامل بر زبان های PHP و JavaScript
-- ساخت قالب و افزونه های اختصاصی وردپرس
-- طراحی رابط کاربری حرفه ای
-- طراحی و ساخت سایت های اختصاصی
-- ساخت اسکریپت و ابزارهای مختلف تحت وب
-- معماری دیتابیس با MySQL و طراحی REST API
-
-</div>
-
-## WordPress products
-
-My WordPress themes and plugins :
-[rtl-theme.com/author/omidw/products](https://www.rtl-theme.com/author/omidw/products/)
 
 
+# امید زاهدی
 
-## Tech stack
+### برنامه نویس فول استک وب، معمار نرم افزار و توسعه دهنده محصولات نرم افزاری
 
-<p align="center">
-  <code>PHP</code> <code>JavaScript</code> <code>WordPress Themes</code> <code>WordPress Plugins</code> <code>MySQL</code> <code>REST API</code> <code>UI Design</code>
-</p>
+من امید زاهدی هستم و بیش از ۱۵ ساله که در دنیای برنامه نویسی و توسعه نرم افزار فعالیت می کنم. بیشتر فعالیتم در زمینه طراحی و پیاده سازی وب سایت ها، سامانه های اختصاصی و ابزارهای نرم افزاری بوده و در این سال ها با تکنولوژی ها و حوزه های مختلفی کار کردم.
 
-## Let's work together
+بخش اصلی کار من توسعه نرم افزارهای تحت وب با PHP و JavaScript هست. از طراحی و پیاده سازی بخش های ظاهری سایت گرفته تا توسعه بخش های سمت سرور، طراحی پایگاه داده، ساخت API و پیاده سازی منطق برنامه. معمولا سعی می کنم قبل از شروع هر پروژه، ساختار و معماری مناسبی براش در نظر بگیرم تا نتیجه نهایی علاوه بر اینکه درست کار می کنه، قابل توسعه و نگهداری هم باشه.
 
-Have a project in mind? Reach me at [omidz2069@gmail.com](mailto:omidz2069@gmail.com), on [Telegram](https://t.me/Anony_muos), or visit [omidzahedi.ir](https://omidzahedi.ir).
+یکی از زمینه های اصلی فعالیتم وردپرس هست. در این حوزه افزونه ها و قالب های اختصاصی توسعه می دم و روی ساخت محصولات نرم افزاری کار می کنم. علاوه بر وردپرس، تجربه توسعه افزونه های مرورگر برای Chrome و Firefox، ابزارهای آنلاین و پنل های مدیریتی رو هم دارم.
 
-<div dir="rtl" align="right">
+در کنار توسعه وب، با توسعه اپلیکیشن های اندروید و حوزه هایی مثل پردازش تصویر و OCR هم آشنایی و تجربه دارم. همچنین به آموزش برنامه نویسی علاقه مندم و در این زمینه به صورت آنلاین فعالیت می کنم.
 
-برای همکاری و سفارش پروژه با من در ارتباط باشید.
+### مهارت ها و تکنولوژی ها
 
-</div>
+**زبان های برنامه نویسی**
+- PHP
+- JavaScript
+- Bash
+
+**توسعه وب**
+- HTML و CSS
+- JavaScript و توسعه رابط کاربری
+- PHP و برنامه نویسی سمت سرور
+- طراحی و پیاده سازی سامانه های تحت وب
+- طراحی و توسعه API
+
+**وردپرس**
+- توسعه افزونه های اختصاصی
+- طراحی و توسعه قالب وردپرس
+- توسعه محصولات تجاری و امکانات سفارشی
+- کار با ساختار داخلی وردپرس و API های آن
+
+**پایگاه داده**
+- MySQL
+- SQLite
+- طراحی ساختار پایگاه داده و بهینه سازی کوئری ها
+
+**سایر مهارت ها**
+- طراحی معماری نرم افزار
+- توسعه افزونه های مرورگر
+- توسعه اپلیکیشن های اندروید
+- پردازش تصویر و OCR
+- کار با Linux و Bash
+- مدیریت نسخه با Git
+
+### زمینه های مورد علاقه
+
+همیشه به یادگیری تکنولوژی های جدید و پیدا کردن راه حل های بهتر برای مسائل برنامه نویسی علاقه داشتم. بیشتر از اینکه صرفا با یک زبان یا ابزار خاص کار کنم، از طراحی و ساخت یک محصول کامل، حل مسائل پیچیده و تبدیل یک ایده به نرم افزاری کاربردی لذت می برم.
+
+در حال حاضر تمرکزم روی توسعه پروژه های اختصاصی، ساخت محصولات نرم افزاری جدید و بهبود تجربه کاربری و کیفیت فنی نرم افزارهاست. به همکاری در پروژه های برنامه نویسی، به خصوص در زمینه توسعه وب و محصولات مبتنی بر وردپرس هم علاقه مندم.
+
+### راه های ارتباطی
+
+- **وب سایت شخصی:** [omidzahedi.ir](https://omidzahedi.ir)
+- **لینکدین:** [linkedin.com/in/anonymuos](https://www.linkedin.com/in/anonymuos)
+- **تلگرام:** [t.me/Anony_muos](https://t.me/Anony_muos)
+- **محصولات نرم افزاری:** [صفحه من در راست چین](https://www.rtl-theme.com/author/omidw/products/)
+
